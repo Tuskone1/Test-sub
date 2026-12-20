@@ -1,6 +1,6 @@
 {
   "mode": "auto",
-  "updated_utc": "2026-12-20T13:32:09+00:00",
+  "updated_utc": "2026-12-20T18:35:32+00:00",
   "probe_url": "https://cp.cloudflare.com/generate_204",
   "verify_url": "https://www.gstatic.com/generate_204",
   "sources": [
@@ -31,8 +31,8 @@
     },
     {
       "group": "BYPASS",
-      "status": "error",
-      "error_type": "URLError"
+      "status": "ok",
+      "candidates_added": 0
     },
     {
       "group": "BYPASS",
@@ -42,7 +42,7 @@
     {
       "group": "BYPASS",
       "status": "ok",
-      "candidates_added": 30
+      "candidates_added": 9
     },
     {
       "group": "BYPASS",
@@ -72,7 +72,7 @@
     {
       "group": "BACKUP",
       "status": "ok",
-      "candidates_added": 9
+      "candidates_added": 15
     },
     {
       "group": "BACKUP",
@@ -102,7 +102,7 @@
     {
       "group": "BACKUP",
       "status": "ok",
-      "candidates_added": 8
+      "candidates_added": 5
     },
     {
       "group": "BACKUP",
@@ -182,7 +182,7 @@
     {
       "group": "JSON",
       "status": "ok",
-      "candidates_added": 25
+      "candidates_added": 27
     },
     {
       "group": "JSON",
@@ -202,7 +202,7 @@
     {
       "group": "JSON",
       "status": "ok",
-      "candidates_added": 28
+      "candidates_added": 16
     },
     {
       "group": "MIXED",
@@ -213,64 +213,64 @@
   "groups": {
     "DE": {
       "status": "fresh",
-      "candidates_tested": 31,
-      "first_passed": 12,
-      "passed": 9,
-      "selected": 9,
+      "candidates_tested": 25,
+      "first_passed": 9,
+      "passed": 8,
+      "selected": 8,
       "hysteria2_tested": 2,
-      "hysteria2_passed": 0,
-      "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "hysteria2_passed": 1,
+      "hysteria2_selected": 1,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "FI": {
-      "status": "previous",
-      "candidates_tested": 5,
-      "first_passed": 0,
-      "passed": 0,
-      "selected": 1,
+      "status": "fresh",
+      "candidates_tested": 10,
+      "first_passed": 2,
+      "passed": 2,
+      "selected": 2,
       "hysteria2_tested": 1,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T06:34:08+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "SE": {
       "status": "fresh",
-      "candidates_tested": 7,
+      "candidates_tested": 8,
       "first_passed": 3,
       "passed": 3,
       "selected": 3,
       "hysteria2_tested": 2,
       "hysteria2_passed": 1,
       "hysteria2_selected": 1,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "NL": {
       "status": "fresh",
-      "candidates_tested": 40,
-      "first_passed": 26,
-      "passed": 15,
+      "candidates_tested": 24,
+      "first_passed": 11,
+      "passed": 10,
       "selected": 10,
-      "hysteria2_tested": 6,
-      "hysteria2_passed": 2,
-      "hysteria2_selected": 1,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "hysteria2_tested": 4,
+      "hysteria2_passed": 3,
+      "hysteria2_selected": 3,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "US": {
       "status": "fresh",
       "candidates_tested": 15,
-      "first_passed": 9,
+      "first_passed": 12,
       "passed": 9,
       "selected": 9,
-      "hysteria2_tested": 0,
-      "hysteria2_passed": 0,
-      "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "hysteria2_tested": 2,
+      "hysteria2_passed": 1,
+      "hysteria2_selected": 1,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "GB": {
-      "status": "fresh",
-      "candidates_tested": 4,
-      "first_passed": 1,
-      "passed": 1,
+      "status": "previous",
+      "candidates_tested": 5,
+      "first_passed": 0,
+      "passed": 0,
       "selected": 1,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
@@ -279,25 +279,25 @@
     },
     "FR": {
       "status": "fresh",
-      "candidates_tested": 7,
+      "candidates_tested": 6,
       "first_passed": 3,
       "passed": 3,
       "selected": 3,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "PL": {
       "status": "fresh",
-      "candidates_tested": 14,
-      "first_passed": 5,
-      "passed": 5,
-      "selected": 5,
-      "hysteria2_tested": 2,
-      "hysteria2_passed": 1,
-      "hysteria2_selected": 1,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "candidates_tested": 32,
+      "first_passed": 20,
+      "passed": 14,
+      "selected": 10,
+      "hysteria2_tested": 5,
+      "hysteria2_passed": 5,
+      "hysteria2_selected": 5,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "CA": {
       "status": "previous",
@@ -312,18 +312,18 @@
     },
     "TR": {
       "status": "fresh",
-      "candidates_tested": 2,
-      "first_passed": 1,
-      "passed": 1,
-      "selected": 1,
+      "candidates_tested": 6,
+      "first_passed": 3,
+      "passed": 3,
+      "selected": 3,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "ES": {
       "status": "previous",
-      "candidates_tested": 0,
+      "candidates_tested": 2,
       "first_passed": 0,
       "passed": 0,
       "selected": 1,
@@ -334,20 +334,20 @@
     },
     "CZ": {
       "status": "fresh",
-      "candidates_tested": 4,
+      "candidates_tested": 3,
       "first_passed": 1,
       "passed": 1,
       "selected": 1,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "CH": {
-      "status": "fresh",
-      "candidates_tested": 2,
-      "first_passed": 1,
-      "passed": 1,
+      "status": "previous",
+      "candidates_tested": 1,
+      "first_passed": 0,
+      "passed": 0,
       "selected": 1,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
@@ -356,18 +356,18 @@
     },
     "AT": {
       "status": "fresh",
-      "candidates_tested": 5,
-      "first_passed": 1,
-      "passed": 1,
-      "selected": 1,
+      "candidates_tested": 3,
+      "first_passed": 2,
+      "passed": 2,
+      "selected": 2,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "NO": {
       "status": "previous",
-      "candidates_tested": 2,
+      "candidates_tested": 3,
       "first_passed": 0,
       "passed": 0,
       "selected": 1,
@@ -378,58 +378,58 @@
     },
     "JP": {
       "status": "fresh",
-      "candidates_tested": 4,
+      "candidates_tested": 3,
       "first_passed": 2,
       "passed": 2,
       "selected": 2,
       "hysteria2_tested": 1,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "RU": {
       "status": "fresh",
-      "candidates_tested": 6,
+      "candidates_tested": 9,
       "first_passed": 1,
       "passed": 1,
       "selected": 1,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "HK": {
       "status": "fresh",
-      "candidates_tested": 3,
-      "first_passed": 1,
-      "passed": 1,
-      "selected": 1,
+      "candidates_tested": 5,
+      "first_passed": 2,
+      "passed": 2,
+      "selected": 2,
       "hysteria2_tested": 1,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "SG": {
       "status": "fresh",
       "candidates_tested": 7,
       "first_passed": 6,
-      "passed": 6,
-      "selected": 6,
-      "hysteria2_tested": 3,
-      "hysteria2_passed": 3,
-      "hysteria2_selected": 3,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "passed": 5,
+      "selected": 5,
+      "hysteria2_tested": 2,
+      "hysteria2_passed": 2,
+      "hysteria2_selected": 2,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "BR": {
       "status": "fresh",
-      "candidates_tested": 2,
+      "candidates_tested": 1,
       "first_passed": 1,
       "passed": 1,
       "selected": 1,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "MD": {
       "status": "previous",
@@ -443,19 +443,19 @@
       "last_success_utc": "2026-12-19T18:34:32+00:00"
     },
     "UA": {
-      "status": "fresh",
-      "candidates_tested": 10,
-      "first_passed": 8,
-      "passed": 8,
+      "status": "previous",
+      "candidates_tested": 0,
+      "first_passed": 0,
+      "passed": 0,
       "selected": 8,
-      "hysteria2_tested": 2,
-      "hysteria2_passed": 2,
+      "hysteria2_tested": 0,
+      "hysteria2_passed": 0,
       "hysteria2_selected": 2,
       "last_success_utc": "2026-12-20T13:32:09+00:00"
     },
     "BY": {
       "status": "previous",
-      "candidates_tested": 3,
+      "candidates_tested": 2,
       "first_passed": 0,
       "passed": 0,
       "selected": 1,
@@ -465,32 +465,32 @@
       "last_success_utc": "2026-12-14T17:39:17+00:00"
     },
     "IN": {
-      "status": "previous",
-      "candidates_tested": 0,
-      "first_passed": 0,
-      "passed": 0,
-      "selected": 1,
-      "hysteria2_tested": 0,
-      "hysteria2_passed": 0,
-      "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-19T13:23:18+00:00"
-    },
-    "LT": {
-      "status": "fresh",
-      "candidates_tested": 12,
-      "first_passed": 3,
-      "passed": 3,
-      "selected": 3,
-      "hysteria2_tested": 2,
-      "hysteria2_passed": 2,
-      "hysteria2_selected": 2,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
-    },
-    "RO": {
       "status": "fresh",
       "candidates_tested": 1,
       "first_passed": 1,
       "passed": 1,
+      "selected": 1,
+      "hysteria2_tested": 0,
+      "hysteria2_passed": 0,
+      "hysteria2_selected": 0,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
+    },
+    "LT": {
+      "status": "fresh",
+      "candidates_tested": 7,
+      "first_passed": 2,
+      "passed": 2,
+      "selected": 2,
+      "hysteria2_tested": 1,
+      "hysteria2_passed": 1,
+      "hysteria2_selected": 1,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
+    },
+    "RO": {
+      "status": "previous",
+      "candidates_tested": 1,
+      "first_passed": 1,
+      "passed": 0,
       "selected": 1,
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
@@ -506,7 +506,7 @@
       "hysteria2_tested": 0,
       "hysteria2_passed": 0,
       "hysteria2_selected": 0,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     },
     "UZ": {
       "status": "previous",
@@ -521,14 +521,14 @@
     },
     "BYPASS": {
       "status": "fresh",
-      "candidates_tested": 197,
-      "first_passed": 67,
-      "passed": 66,
+      "candidates_tested": 178,
+      "first_passed": 101,
+      "passed": 79,
       "selected": 64,
-      "hysteria2_tested": 3,
-      "hysteria2_passed": 2,
-      "hysteria2_selected": 2,
-      "last_success_utc": "2026-12-20T13:32:09+00:00"
+      "hysteria2_tested": 2,
+      "hysteria2_passed": 1,
+      "hysteria2_selected": 1,
+      "last_success_utc": "2026-12-20T18:35:32+00:00"
     }
   },
   "notes": [
